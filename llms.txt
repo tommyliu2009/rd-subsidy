@@ -4,7 +4,7 @@
 
 - 網址：https://web20.subsidyking.tw/
 - 主題：SBIR、地方型 SBIR 與企業研發補助
-- 收錄：71 筆（開放中 7 筆），更新 2026-12-27
+- 收錄：70 筆（開放中 7 筆），更新 2026-12-28
 - 維護：仁禾資訊管理
 
 ## 重要頁面
@@ -20,8 +20,8 @@
 - 出處：https://www.sbir.org.tw/sbir/info
 
 ## 研發補助一覽
+- [開放中] 116年度協助傳統產業技術開發計畫（CITD）（經濟部產業發展署，截止 2027-01-22）：https://web20.subsidyking.tw/p/2.html
 - [開放中] 116年度SIIR服務業創新研發計畫（經濟部商業發展署，截止 2027-01-27）：https://web20.subsidyking.tw/p/48803.html
-- [開放中] 116年度「服務業創新研發計畫(SIIR)」（經濟部商業發展署，截止 2027-01-27）：https://web20.subsidyking.tw/p/48807.html
 - [開放中] 國科會116年度「性別與科技研究計畫」（國家科學及技術委員會，截止 2027-03-05）：https://web20.subsidyking.tw/p/48813.html
 - [開放中] A+企業創新研發淬鍊計畫－稀土自主化關鍵製程、輔料耗材與新應用開發（經濟部產業技術司，截止 2027-12-31）：https://web20.subsidyking.tw/p/89.html
 - [開放中] 小型企業創新研發計畫（中央型SBIR）（經濟部中小及新創企業署，截止 隨時受理）：https://web20.subsidyking.tw/p/93.html
@@ -59,7 +59,6 @@
 - [常態性/依公告] 臺北市政府衛生局統籌款研究發展獎勵要點（臺北市政府衛生局，截止 依公告）：https://web20.subsidyking.tw/p/2677.html
 - [常態性/依公告] 花蓮縣地方產業創新研發推動計畫(地方型SBIR)補助作業要點（花蓮縣政府，截止 依公告）：https://web20.subsidyking.tw/p/48571.html
 - [已截止] 115年度SIIR服務業創新研發計畫（經濟部商業發展署，截止 2026-01-30）：https://web20.subsidyking.tw/p/1.html
-- [已截止] 115年度協助傳統產業技術開發計畫（CITD）（經濟部產業發展署，截止 2026-02-09）：https://web20.subsidyking.tw/p/2.html
 - [已截止] 115年度臺東縣地方型SBIR（地方產業創新研發推動計畫）（臺東縣政府，截止 2026-03-31）：https://web20.subsidyking.tw/p/3.html
 - [已截止] 115年度連江縣地方型SBIR（地方產業創新研發推動計畫）（連江縣政府產業發展處，截止 2026-04-23）：https://web20.subsidyking.tw/p/4.html
 - [已截止] 115年度彰化縣地方型SBIR（地方產業創新研發推動計畫）（彰化縣政府經濟暨綠能發展處，截止 2026-04-30）：https://web20.subsidyking.tw/p/5.html
